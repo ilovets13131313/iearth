@@ -1,0 +1,29 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="sam3-wind-api",
+    version="0.1.0",
+    packages=find_packages(),
+    install_requires=[
+        "fastapi>=0.100.0",
+        "uvicorn>=0.24.0",
+        "python-multipart>=0.0.9",
+        "torch>=2.2.0",
+        "torchvision>=0.15.0",
+        "timm>=1.0.17",
+        "numpy>=1.26,<2",
+        "tqdm",
+        "ftfy==6.1.1",
+        "regex",
+        "iopath>=0.1.10",
+        "typing_extensions",
+        "huggingface_hub",
+        "einops",
+        "opencv-python",
+        "pillow",
+        "scipy",
+        "pyproj>=3.6.0",
+        "shapely>=2.0.0",
+        "geojson",
+    ],
+)
